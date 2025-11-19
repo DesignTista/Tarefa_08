@@ -1,0 +1,146 @@
+body {
+  
+  text-align: center;
+  padding-bottom: 500px;
+  background-color: rgb(0, 16, 59);
+
+}
+
+h1{
+  
+  color: rgb(252, 252, 252);
+
+}
+
+.h1painel{
+  
+  color: rgb(0, 16, 59);
+
+}
+
+p{
+  
+  color: rgb(255, 255, 255);
+  padding: 10px;
+
+}
+
+.logo{
+  
+
+    
+    border-radius: 20px; 
+    
+}
+
+.logo img{
+  text-align: center;
+  width: 50%;
+}
+
+.textopainel{
+    position: absolute;
+    top: 40%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    
+    text-align: center;
+    width: 90%; 
+    z-index: 10; 
+    color: #ffffff; 
+}
+
+.conteudo h1{
+  color: #ffffff;
+}
+
+.logos-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px; 
+    margin-bottom: 80px;
+    flex-wrap: wrap; 
+}
+
+.logo-solo {
+    height: 120px;
+    width: auto;
+}
+
+.logo-escrita {
+    height: 90px; 
+    width: auto;
+}
+
+.title{
+  margin-top: 10%;
+  margin-bottom: 5%;
+}
+
+footer{
+  margin-top: 15%;
+ 
+  
+}
+
+.visao{
+  
+  margin-bottom: 5%;
+}
+
+
+
+.areabolas {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  gap: 20px; 
+  padding: 70px; 
+  
+}
+
+
+.bolacontato {
+  width: 200px; 
+  height: 200px; 
+ 
+  border-radius: 50%;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  cursor: pointer; 
+}
+
+
+.bola1 {
+  background-color: #4285f4; 
+  background-image: url('./Assets site/Contato/face.png');
+  background-size: cover;
+}
+
+.bola2 {
+  background-color: #ff52f1; 
+  background-image: url('./Assets site/Contato/insta.png');
+  background-size: cover;
+}
+
+.bola3 {
+  background-color: #25d366; 
+  background-image: url('./Assets site/Contato/zap.png');
+  background-size: cover;
+}
+.bola4 {
+  background-color: #25d366; 
+  background-image: url('./Assets site/Contato/fone.png');
+  background-size: cover;
+}
+
+
+.bolacontato:hover {
+ 
+  transform: scale(1.1);
+  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
